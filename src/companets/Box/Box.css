@@ -1,0 +1,42 @@
+.boxes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* avtomatik moslashadi */
+  gap: 30px;
+  padding: 40px 20px;
+  background-color: #f7f9fc;
+  justify-items: center;
+}
+
+.boxes > * {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  max-width: 360px;
+  width: 100%;
+}
+
+.boxes > *:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.boxes img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.boxes h4 {
+  font-size: 20px;
+  color: #222;
+  margin: 16px;
+}
+
+.boxes p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+  margin: 0 16px 20px;
+}
